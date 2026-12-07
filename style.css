@@ -354,3 +354,11 @@ ul.chicago a{word-break:break-all;color:var(--accent)}
 .explore{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
 @media (min-width:700px) and (max-width:1023px){.explore{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .explore .num{margin-bottom:0;padding-bottom:14px}
+
+/* Author portraits */
+.author-head.has-portrait{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:clamp(24px,4vw,48px);align-items:end}
+.portrait{margin:0}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:12px;box-shadow:var(--shadow-lg);background:var(--paper2)}
+.portrait figcaption{margin-top:8px;font:12px/1.45 var(--sans);color:var(--faint)}
+.portrait figcaption a{color:var(--soft)}
+@media (max-width:700px){.author-head.has-portrait{grid-template-columns:minmax(0,1fr)}.portrait{max-width:280px;order:-1}}
