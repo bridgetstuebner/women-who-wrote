@@ -316,3 +316,10 @@ ol.bib a{word-break:break-all;font:13px var(--sans);color:var(--soft);margin-top
 .takeaway .eye{margin-bottom:10px}
 .takeaway p:last-child{margin:0;font:400 clamp(1.2rem,2vw,1.45rem)/1.5 var(--display);color:var(--ink);max-width:56ch}
 .nowp .cite{margin:18px 0 0}
+
+/* Timeline links to author pages */
+.tljs .tl-headline a.tl-author-link{color:inherit!important;text-decoration:none;background-image:linear-gradient(var(--accent),var(--accent));background-size:0 2px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .25s}
+.tljs .tl-headline a.tl-author-link:hover{color:var(--accent)!important;background-size:100% 2px}
+.tljs p.tl-more{margin-top:14px}
+.tljs p.tl-more a{font:600 13px var(--sans)!important;letter-spacing:.04em;color:var(--accent)!important;text-decoration:none;padding:8px 14px;border:1px solid var(--accent);border-radius:999px;display:inline-block;transition:background .15s,color .15s}
+.tljs p.tl-more a:hover{background:var(--accent);color:var(--paper)!important}
