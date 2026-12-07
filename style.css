@@ -323,3 +323,10 @@ ol.bib a{word-break:break-all;font:13px var(--sans);color:var(--soft);margin-top
 .tljs p.tl-more{margin-top:14px}
 .tljs p.tl-more a{font:600 13px var(--sans)!important;letter-spacing:.04em;color:var(--accent)!important;text-decoration:none;padding:8px 14px;border:1px solid var(--accent);border-radius:999px;display:inline-block;transition:background .15s,color .15s}
 .tljs p.tl-more a:hover{background:var(--accent);color:var(--paper)!important}
+
+/* Chicago bibliography: hanging indent */
+.bibsec{background:var(--card);border:1px solid var(--rule);border-radius:var(--radius);padding:clamp(22px,4vw,40px);box-shadow:var(--shadow);margin-bottom:22px}
+.bibsec h2{margin:0 0 18px}
+ul.chicago{list-style:none;margin:0;padding:0}
+ul.chicago li{padding-left:2.2em;text-indent:-2.2em;margin:0 0 14px;font-size:1rem;line-height:1.6}
+ul.chicago a{word-break:break-all;color:var(--accent)}
