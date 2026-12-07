@@ -40,9 +40,14 @@
 </section>
 <section class="band">
   <h2 class="st"><span>A timeline of the authors</span></h2>
-  <div class="tljs">
-    <iframe src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1T9yzkMPOpA8Mzyd88URMoml7jQGDlv9okPSy8CzmOxM&font=PlayfairDisplay-Muli&lang=en&initial_zoom=2&height=650" title="Interactive timeline of the authors" loading="lazy" allowfullscreen></iframe>
-  </div>
+  <link rel="stylesheet" href="https://cdn.knightlab.com/libs/timeline3/latest/css/timeline.css">
+  <div class="tljs"><div id="timeline-embed"><noscript><p class="tl-fallback">Turn on JavaScript to see the interactive timeline, or browse <a href="authors/">the authors</a>.</p></noscript></div></div>
+  <script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline-min.js"></script>
+  <script>
+    window.timeline = new TL.Timeline('timeline-embed',
+      'https://docs.google.com/spreadsheets/d/1T9yzkMPOpA8Mzyd88URMoml7jQGDlv9okPSy8CzmOxM/pubhtml',
+      { initial_zoom: 2, hash_bookmark: false, timenav_height_percentage: 28, scale_factor: 1.5, font: null, marker_padding: 6 });
+  </script>
 </section>
 <h2 class="st"><span>Explore</span></h2>
 <div class="cards explore"><a class="card" href="romantic-era/"><span class="num">01</span><h3>The Romantic Era</h3><p>What women wrote about, and the sexism they faced when their identities were revealed.</p><span class="go" aria-hidden="true">→</span></a><a class="card" href="authors/"><span class="num">02</span><h3>The Authors</h3><p>Profiles from Mary Wollstonecraft to Harper Lee, grouped by the century they were born in.</p><span class="go" aria-hidden="true">→</span></a><a class="card" href="booktok/"><span class="num">03</span><h3>BookTok</h3><p>How a TikTok community is reshaping what gets read, and who gets taken seriously.</p><span class="go" aria-hidden="true">→</span></a><a class="card" href="then-and-now/"><span class="num">04</span><h3>Then &amp; Now</h3><p>The threads connecting pseudonymous Victorians to today’s romance bestsellers.</p><span class="go" aria-hidden="true">→</span></a></div>
