@@ -330,3 +330,11 @@ ol.bib a{word-break:break-all;font:13px var(--sans);color:var(--soft);margin-top
 ul.chicago{list-style:none;margin:0;padding:0}
 ul.chicago li{padding-left:2.2em;text-indent:-2.2em;margin:0 0 14px;font-size:1rem;line-height:1.6}
 ul.chicago a{word-break:break-all;color:var(--accent)}
+
+/* Austen quote on Then & Now */
+.aquote{margin:4px 0 22px;padding:20px 22px 18px 26px;background:var(--paper2);border-left:4px solid var(--accent);border-radius:0 12px 12px 0}
+.aquote blockquote{margin:0}
+.aquote blockquote p{margin:0;font:italic 400 1.18rem/1.5 var(--display);color:var(--ink)}
+.aquote figcaption{margin-top:10px;font:500 13px var(--sans);color:var(--soft)}
+.aquote figcaption::before{content:"— "}
+.aquote figcaption a{color:var(--accent)}
