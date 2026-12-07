@@ -346,3 +346,8 @@ ul.chicago a{word-break:break-all;color:var(--accent)}
 .about-text p:first-child::first-letter{float:left;font:500 3.2em/.82 var(--display);color:var(--accent);margin:.06em .1em 0 0}
 .about-text p:last-child{margin:0}
 @media (max-width:600px){.about{grid-template-columns:minmax(0,1fr)}}
+.about{grid-template-columns:minmax(0,300px) minmax(0,1fr);align-items:center}
+.about-photo{margin:0;position:relative}
+.about-photo img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:12px;box-shadow:var(--shadow-lg)}
+.about-photo::before{content:"";position:absolute;inset:12px -12px -12px 12px;border:1.5px solid var(--accent);border-radius:12px;z-index:-1}
+@media (max-width:700px){.about{grid-template-columns:minmax(0,1fr)}.about-photo{max-width:320px;margin:0 auto 8px}}
