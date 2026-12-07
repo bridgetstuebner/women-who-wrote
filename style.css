@@ -315,3 +315,4 @@ ol.bib a{word-break:break-all;font:13px var(--sans);color:var(--soft);margin-top
 .takeaway{margin:40px 0 0;padding:clamp(24px,4vw,40px) clamp(24px,4vw,44px);background:var(--paper2);border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0}
 .takeaway .eye{margin-bottom:10px}
 .takeaway p:last-child{margin:0;font:400 clamp(1.2rem,2vw,1.45rem)/1.5 var(--display);color:var(--ink);max-width:56ch}
+.nowp .cite{margin:18px 0 0}
