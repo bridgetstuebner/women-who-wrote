@@ -385,3 +385,10 @@ ul.chicago a{word-break:break-all;color:var(--accent)}
 .hero-side .stat-src{grid-column:1/-1;margin-top:0}
 @media (max-width:820px){.hero-side{max-width:560px}.hero-photo img{aspect-ratio:3/2}}
 @media (max-width:460px){.hero-side .stats{grid-template-columns:1fr}.hero-side .arr{transform:none}}
+
+/* Podcast */
+.podcast{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:var(--radius);padding:clamp(22px,4vw,36px);margin-bottom:22px;box-shadow:var(--shadow)}
+.pod-head h2{margin:0 0 8px;font-size:clamp(1.5rem,2.6vw,2rem)}
+.pod-head p:last-child{margin:0 0 18px;color:var(--soft);max-width:60ch}
+.pod-frame{display:block;width:100%;height:228px;border:0;border-radius:12px}
+.pod-link{margin:10px 0 0;font:13px var(--sans);color:var(--faint)}
